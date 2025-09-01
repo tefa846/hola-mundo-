@@ -1,0 +1,10 @@
+class saludo:
+  def _init_(self, nombre): #metodo constructor 
+  self.nombre = nombre
+
+
+  def saludar (self): #metodo para saludar 
+  print (f"hola¨{self.nombre},bienvenido al mundo de python")
+
+persona = saludo("juan") #crear objeto de la clase
+persona.saludar() # ejecutar metodo
